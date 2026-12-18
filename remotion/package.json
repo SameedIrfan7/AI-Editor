@@ -1,0 +1,19 @@
+{
+  "name": "d4vnci-after-hours",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio src/index.jsx",
+    "render": "node render.cjs render D4vnci build/After-Hours.mp4",
+    "list": "node render.cjs list",
+    "proof": "node render.cjs proof D4vnci build/proof 0,90,180,360,510,750,899"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.544",
+    "@remotion/renderer": "4.0.544",
+    "@remotion/bundler": "4.0.544",
+    "remotion": "4.0.544",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "zod": "4.6.7"
+  }
+}

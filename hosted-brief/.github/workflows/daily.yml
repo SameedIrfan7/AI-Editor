@@ -1,0 +1,50 @@
+name: Daily video brief
+
+on:
+  schedule:
+    - cron: '15 11 * * *'
+  workflow_dispatch:
+    inputs:
+      fixture:
+        description: Render a clearly labeled test from fixed sample headlines
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: daily-video-brief
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install renderer and neural voice
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends ffmpeg fonts-dejavu-core fonts-lato
+          python -m pip install 'Pillow==11.3.0' 'piper-tts==1.4.1'
+          python -m piper.download_voices --data-dir voice en_US-lessac-medium
+      - name: Research, compose and validate
+        env:
+          IS_FIXTURE: ${{ inputs.fixture || false }}
+        run: |
+          if [ "$IS_FIXTURE" = true ]; then fixture=--fixture; else fixture=; fi
+          python daily.py --voice voice/en_US-lessac-medium.onnx --output out $fixture
+      - name: Keep private deliverables
+        uses: actions/upload-artifact@v4
+        with:
+          name: daily-video-brief
+          path: |
+            out/*.mp4
+            out/*.json
+            out/*.srt
+          if-no-files-found: error
+          retention-days: 3

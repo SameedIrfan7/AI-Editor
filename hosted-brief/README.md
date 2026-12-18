@@ -1,0 +1,11 @@
+# Daily video briefing runner
+
+GitHub Actions schedules an English technology and world headlines briefing daily at 4:45 p.m. India time. Scheduled Actions can start late. For each run, public publisher RSS feeds provide timely headlines, results are ranked for coverage and freshness, and the runner creates original graphics and Piper narration. Source links accompany the 720×1280 H.264/AAC preview and SRT. This version speaks attributed headlines, with original generated graphics. It has no presenter, copied news footage, or LLM-authored reporting. The private editor pilot and source media stay off this repository.
+
+Run the workflow with the fixture input enabled to test rendering without sending a real brief. Tests are labeled, and the delivery script skips them.
+
+The owner-side Google Apps Script in `Delivery.gs` polls private Actions artifacts after the scheduled start. It's authorized by the owner, sends only to the executing Google account, and puts each finished package in a `YYYY-MM-DD` subfolder of the configured private Drive folder. It calls GitHub with a fine-grained token limited to this repository and Actions read access. Put that token into the Apps Script project's Script Properties as `GITHUB_ACTIONS_READ_TOKEN`, never in this repository or in a chat. Import the script in the intended Google account and authorize `installDailyDelivery` once. The GitHub runner cannot perform this Google authorization. Delivery begins only after a successful non-fixture package and will retry unsuccessful deliveries from subsequent trigger runs.
+
+See [GitHub schedules](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule), [Piper](https://github.com/OHF-Voice/piper1-gpl), and [Apps Script triggers](https://developers.google.com/apps-script/guides/triggers/installable) for runtime and authorization details.
+
+The editorial version opens each story with an original illustrated host and moves to a highlighted source detail when the source supplies a usable complete sentence. The host mouth motion follows the synthetic narration envelope. Original pitch accents and a restrained synthesized bed support the cuts. The briefing quotes attributed RSS evidence and includes publisher links. It does not independently investigate or verify the underlying events.

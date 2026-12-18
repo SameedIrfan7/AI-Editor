@@ -1,0 +1,7 @@
+# Optional local transcription stack tested on Kali x86_64 with Python 3.14.
+faster-whisper==1.2.1
+ctranslate2==4.9.1
+av==19.0.2
+tokenizers==0.23.3
+huggingface-hub==2.5.0
+onnxruntime==1.32.0

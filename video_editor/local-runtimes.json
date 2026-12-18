@@ -1,0 +1,56 @@
+[
+  {
+    "id": "tesseract-local",
+    "kind": "runtime",
+    "status": "installed",
+    "version": "5.5.0",
+    "supported_operations": [
+      "English on-screen text recognition"
+    ],
+    "files": {
+      ".cache/models/tessdata/eng.traineddata": "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2"
+    }
+  },
+  {
+    "id": "pocket-tts-local",
+    "kind": "runtime",
+    "status": "installed",
+    "version": "2.0.4",
+    "supported_operations": [
+      "Personal reference conditioned English speech"
+    ],
+    "files": {
+      ".cache/voice/sherpa-onnx-pocket-tts-2026-01-26/lm_flow.onnx": "79c013a554a54e63319c33c0cc8830cbbedc9b7e448ae7e26f7923ae11f9873e",
+      ".cache/voice/sherpa-onnx-pocket-tts-2026-01-26/lm_main.onnx": "255d1a9263c5abdf36034abfc19c11d21cc5f40f0f87d8361288e972cbd5c578",
+      ".cache/voice/sherpa-onnx-pocket-tts-2026-01-26/encoder.onnx": "e8f2f6d301ffb96e398b138a7dc6d3038622d236044636b73d920bab85890260",
+      ".cache/voice/sherpa-onnx-pocket-tts-2026-01-26/decoder.onnx": "f267880fde6c58b17b0a8f3647eaf8dcfad321f833f32d583ebc2fb2d1a15f10",
+      ".cache/voice/sherpa-onnx-pocket-tts-2026-01-26/text_conditioner.onnx": "0b84e837d7bfaf2c896627b03e3f080320309f37f4fc7df7698c644f7ba5e6b1",
+      ".cache/voice/sherpa-onnx-pocket-tts-2026-01-26/vocab.json": "6fb646346cf931016f70c4921aab0900ce7a304b893cb02135c74e294abfea01",
+      ".cache/voice/sherpa-onnx-pocket-tts-2026-01-26/token_scores.json": "5be2f278caf9b9800741f0fd82bff677f4943ec764c356f907213434b622d958",
+      ".cache/voice/runtime/sherpa_onnx/lib/_sherpa_onnx.cpython-314-x86_64-linux-gnu.so": "f8c9d3d2450054955d78f1b714b6292c1ea5c7b9f1214c0ed76bb651ec486fe1",
+      ".cache/voice/runtime/sherpa_onnx/lib/libonnxruntime.so": "4b3607aebd1784b26b6f9b20e4bd974c7ab8287043e4d095cb7d2cb40b5e566e",
+      ".cache/voice/runtime/sherpa_onnx/lib/libsherpa-onnx-c-api.so": "b39629eda4ebcac8d952a928a2ef36d0b23d519a1b31cbdba1f87776602bfba7",
+      ".cache/voice/runtime/sherpa_onnx/lib/libsherpa-onnx-cxx-api.so": "fa85d6c46757f8e11261022007ac04f9389c5ead7f1cf3662ccef7efb9492824"
+    }
+  },
+  {
+    "id": "kokoro-local",
+    "kind": "runtime",
+    "status": "installed",
+    "version": "1.13.8",
+    "supported_operations": [
+      "English non-personal narration"
+    ],
+    "files": {
+      ".cache/voice/kokoro-int8-en-v0_19/model.int8.onnx": "e0530c5031c03c5dc957edfc6d72582c2246e9b4566643ff67eeb03610c11641",
+      ".cache/voice/kokoro-int8-en-v0_19/voices.bin": "a372c67b056ef0b695c375d39b99630d23fb07ad4c8d87aa32a19a62fca523ad",
+      ".cache/voice/kokoro-int8-en-v0_19/tokens.txt": "4f31c71282d14af4e926cd12462078fe9d20d00c589e63fe2750a8f56d6d7f7b",
+      ".cache/voice/kokoro-int8-en-v0_19/espeak-ng-data/phontab": "886f3fa402cb0ba73d483aa8ad000af47a6b7cc06293c75a97913fba68a530f6",
+      ".cache/voice/kokoro-int8-en-v0_19/espeak-ng-data/phondata": "4e0288957874029a8c3c9f41a8f517ad4bf18127046decbdd4b9d1d6807ce3a3",
+      ".cache/creative/kokoro/lib/python3.12/site-packages/sherpa_onnx/lib/libsherpa-onnx-c-api.so": "e50ae8bca4db52b7be04f56f8ac1502b940ca124a26fac0d48d8cef7fc9823d4",
+      ".cache/creative/kokoro/lib/python3.12/site-packages/sherpa_onnx/lib/_sherpa_onnx.cpython-312-x86_64-linux-gnu.so": "eb9c3545b310ecd97ba0a2ff53fe39f8d8fb9efaea2dea0ca333ae9050bf2cd2",
+      ".cache/creative/kokoro/lib/python3.12/site-packages/sherpa_onnx/lib/libsherpa-onnx-cxx-api.so": "196b90972ddadf8133663b0cb86063c7b9d247687cd0689d0c800ec1ea08254b",
+      ".cache/creative/kokoro/lib/python3.12/site-packages/sherpa_onnx/lib/libonnxruntime.so": "4b3607aebd1784b26b6f9b20e4bd974c7ab8287043e4d095cb7d2cb40b5e566e"
+    }
+  }
+]

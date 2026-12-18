@@ -1,0 +1,21 @@
+{
+  "id": "remotion-local",
+  "kind": "renderer",
+  "version": "4.0.544",
+  "status": "installed",
+  "command": "./vlog remotion",
+  "integration": "AI Editor Studio and vlog create/rebuild use validated Director props. The explicit remotion subcommand renders static compositions.",
+  "prerequisites": [
+    "node",
+    "@remotion/renderer",
+    "@remotion/bundler",
+    "local headless Chromium",
+    "ffmpeg"
+  ],
+  "supported_operations": [
+    "list registered compositions",
+    "render frame proofs",
+    "render a composition with its audio to H.264 MP4",
+    "render validated Qwen scenes with local media, captions and a stereo mix"
+  ]
+}

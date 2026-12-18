@@ -1,0 +1,793 @@
+[
+  {
+    "name": "Qwen3",
+    "purpose": "Reasoning and AI agents",
+    "category": "AI language and vision models",
+    "shortlist": true,
+    "url": "https://github.com/QwenLM/Qwen3"
+  },
+  {
+    "name": "Qwen3-VL",
+    "purpose": "Image and video understanding",
+    "category": "AI language and vision models",
+    "shortlist": true,
+    "url": "https://github.com/QwenLM/Qwen3-VL"
+  },
+  {
+    "name": "Qwen3-Coder",
+    "purpose": "Coding and automation",
+    "category": "AI language and vision models",
+    "shortlist": false,
+    "url": "https://github.com/QwenLM/Qwen3-Coder"
+  },
+  {
+    "name": "DeepSeek-R1",
+    "purpose": "Advanced reasoning",
+    "category": "AI language and vision models",
+    "shortlist": false,
+    "url": "https://github.com/deepseek-ai/DeepSeek-R1"
+  },
+  {
+    "name": "Gemma",
+    "purpose": "Lightweight AI models",
+    "category": "AI language and vision models",
+    "shortlist": false,
+    "url": "https://ai.google.dev/gemma"
+  },
+  {
+    "name": "Llama",
+    "purpose": "General-purpose AI",
+    "category": "AI language and vision models",
+    "shortlist": false,
+    "url": "https://github.com/meta-llama/llama-models"
+  },
+  {
+    "name": "Qwen-Image",
+    "purpose": "High-quality image generation",
+    "category": "AI image generation and editing",
+    "shortlist": false,
+    "url": "https://github.com/QwenLM/Qwen-Image"
+  },
+  {
+    "name": "Qwen-Image-Edit",
+    "purpose": "Reference-based image editing",
+    "category": "AI image generation and editing",
+    "shortlist": true,
+    "url": "https://github.com/QwenLM/Qwen-Image"
+  },
+  {
+    "name": "FLUX.1 Schnell",
+    "purpose": "Fast, realistic image generation",
+    "category": "AI image generation and editing",
+    "shortlist": true,
+    "url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell"
+  },
+  {
+    "name": "FLUX.2 Klein",
+    "purpose": "Image generation and editing",
+    "category": "AI image generation and editing",
+    "shortlist": false,
+    "url": "https://huggingface.co/black-forest-labs"
+  },
+  {
+    "name": "Z-Image",
+    "purpose": "Photorealistic images",
+    "category": "AI image generation and editing",
+    "shortlist": false,
+    "url": "https://github.com/Tongyi-MAI/Z-Image"
+  },
+  {
+    "name": "SDXL",
+    "purpose": "High-resolution image generation",
+    "category": "AI image generation and editing",
+    "shortlist": false,
+    "url": "https://github.com/Stability-AI/generative-models"
+  },
+  {
+    "name": "SDXL Turbo",
+    "purpose": "Fast image generation",
+    "category": "AI image generation and editing",
+    "shortlist": false,
+    "url": "https://huggingface.co/stabilityai/sdxl-turbo"
+  },
+  {
+    "name": "Stable Diffusion 1.5",
+    "purpose": "Lower hardware requirements",
+    "category": "AI image generation and editing",
+    "shortlist": false,
+    "url": ""
+  },
+  {
+    "name": "ControlNet",
+    "purpose": "Pose, depth and composition control",
+    "category": "AI image generation and editing",
+    "shortlist": false,
+    "url": "https://github.com/lllyasviel/ControlNet"
+  },
+  {
+    "name": "IP-Adapter",
+    "purpose": "Reference-image consistency",
+    "category": "AI image generation and editing",
+    "shortlist": false,
+    "url": "https://github.com/tencent-ailab/IP-Adapter"
+  },
+  {
+    "name": "InstantID",
+    "purpose": "Facial identity preservation",
+    "category": "AI image generation and editing",
+    "shortlist": false,
+    "url": "https://github.com/InstantID/InstantID"
+  },
+  {
+    "name": "PuLID",
+    "purpose": "Consistent identity generation",
+    "category": "AI image generation and editing",
+    "shortlist": false,
+    "url": "https://github.com/ToTheBeginning/PuLID"
+  },
+  {
+    "name": "Wan 2.2",
+    "purpose": "Cinematic text-to-video and image-to-video",
+    "category": "AI video generation and animation",
+    "shortlist": true,
+    "url": "https://github.com/Wan-Video/Wan2.2"
+  },
+  {
+    "name": "Wan 2.1",
+    "purpose": "Smaller video-generation model options",
+    "category": "AI video generation and animation",
+    "shortlist": false,
+    "url": "https://github.com/Wan-Video/Wan2.1"
+  },
+  {
+    "name": "LTX-2.5",
+    "purpose": "Audio-video and multi-shot generation",
+    "category": "AI video generation and animation",
+    "shortlist": true,
+    "url": "https://github.com/Lightricks/LTX-2"
+  },
+  {
+    "name": "HunyuanVideo",
+    "purpose": "Realistic cinematic videos",
+    "category": "AI video generation and animation",
+    "shortlist": false,
+    "url": "https://github.com/Tencent-Hunyuan/HunyuanVideo"
+  },
+  {
+    "name": "CogVideoX",
+    "purpose": "Text-to-video generation",
+    "category": "AI video generation and animation",
+    "shortlist": false,
+    "url": "https://github.com/THUDM/CogVideo"
+  },
+  {
+    "name": "Mochi 1",
+    "purpose": "Realistic motion",
+    "category": "AI video generation and animation",
+    "shortlist": false,
+    "url": "https://github.com/genmoai/mochi"
+  },
+  {
+    "name": "AnimateDiff",
+    "purpose": "Image animation",
+    "category": "AI video generation and animation",
+    "shortlist": false,
+    "url": "https://github.com/guoyww/AnimateDiff"
+  },
+  {
+    "name": "FramePack",
+    "purpose": "Memory-efficient video generation",
+    "category": "AI video generation and animation",
+    "shortlist": false,
+    "url": "https://github.com/lllyasviel/FramePack"
+  },
+  {
+    "name": "Stable Video Diffusion",
+    "purpose": "Image-to-video",
+    "category": "AI video generation and animation",
+    "shortlist": false,
+    "url": "https://github.com/Stability-AI/generative-models"
+  },
+  {
+    "name": "LivePortrait",
+    "purpose": "Portrait animation",
+    "category": "AI video generation and animation",
+    "shortlist": false,
+    "url": "https://github.com/KwaiVGI/LivePortrait"
+  },
+  {
+    "name": "MuseTalk",
+    "purpose": "Lip synchronization",
+    "category": "AI video generation and animation",
+    "shortlist": false,
+    "url": "https://github.com/TMElyralab/MuseTalk"
+  },
+  {
+    "name": "Kokoro",
+    "purpose": "Lightweight natural speech",
+    "category": "Voice generation",
+    "shortlist": true,
+    "url": "https://huggingface.co/hexgrad/Kokoro-82M"
+  },
+  {
+    "name": "F5-TTS",
+    "purpose": "Expressive speech synthesis",
+    "category": "Voice generation",
+    "shortlist": false,
+    "url": "https://github.com/SWivid/F5-TTS"
+  },
+  {
+    "name": "Fish Speech",
+    "purpose": "Realistic voice generation",
+    "category": "Voice generation",
+    "shortlist": true,
+    "url": "https://github.com/fishaudio/fish-speech"
+  },
+  {
+    "name": "CosyVoice",
+    "purpose": "Multilingual speech",
+    "category": "Voice generation",
+    "shortlist": false,
+    "url": "https://github.com/FunAudioLLM/CosyVoice"
+  },
+  {
+    "name": "Chatterbox",
+    "purpose": "Expressive speech and voice cloning",
+    "category": "Voice generation",
+    "shortlist": false,
+    "url": "https://github.com/resemble-ai/chatterbox"
+  },
+  {
+    "name": "Piper",
+    "purpose": "Lightweight offline TTS",
+    "category": "Voice generation",
+    "shortlist": false,
+    "url": "https://github.com/OHF-Voice/piper1-gpl"
+  },
+  {
+    "name": "XTTS v2",
+    "purpose": "Multilingual voice cloning",
+    "category": "Voice generation",
+    "shortlist": false,
+    "url": "https://huggingface.co/coqui/XTTS-v2"
+  },
+  {
+    "name": "OpenVoice",
+    "purpose": "Voice conversion and cloning",
+    "category": "Voice generation",
+    "shortlist": false,
+    "url": "https://github.com/myshell-ai/OpenVoice"
+  },
+  {
+    "name": "Bark",
+    "purpose": "Expressive audio generation",
+    "category": "Voice generation",
+    "shortlist": false,
+    "url": "https://github.com/suno-ai/bark"
+  },
+  {
+    "name": "MusicGen",
+    "purpose": "Music generation",
+    "category": "AI music, sound effects and audio processing",
+    "shortlist": false,
+    "url": "https://github.com/facebookresearch/audiocraft"
+  },
+  {
+    "name": "AudioGen",
+    "purpose": "Sound effect generation",
+    "category": "AI music, sound effects and audio processing",
+    "shortlist": false,
+    "url": "https://github.com/facebookresearch/audiocraft"
+  },
+  {
+    "name": "Stable Audio Open",
+    "purpose": "Music samples and sound effects",
+    "category": "AI music, sound effects and audio processing",
+    "shortlist": false,
+    "url": "https://huggingface.co/stabilityai/stable-audio-open-1.0"
+  },
+  {
+    "name": "AudioLDM 2",
+    "purpose": "Text-to-audio generation",
+    "category": "AI music, sound effects and audio processing",
+    "shortlist": false,
+    "url": "https://github.com/haoheliu/AudioLDM2"
+  },
+  {
+    "name": "ACE-Step",
+    "purpose": "AI song generation",
+    "category": "AI music, sound effects and audio processing",
+    "shortlist": true,
+    "url": "https://github.com/ace-step/ACE-Step"
+  },
+  {
+    "name": "Demucs",
+    "purpose": "Vocal and instrument separation",
+    "category": "AI music, sound effects and audio processing",
+    "shortlist": false,
+    "url": "https://github.com/facebookresearch/demucs"
+  },
+  {
+    "name": "DeepFilterNet",
+    "purpose": "Audio noise removal",
+    "category": "AI music, sound effects and audio processing",
+    "shortlist": false,
+    "url": "https://github.com/Rikorose/DeepFilterNet"
+  },
+  {
+    "name": "RNNoise",
+    "purpose": "Real-time noise suppression",
+    "category": "AI music, sound effects and audio processing",
+    "shortlist": false,
+    "url": "https://github.com/xiph/rnnoise"
+  },
+  {
+    "name": "Audacity",
+    "purpose": "Audio editing",
+    "category": "AI music, sound effects and audio processing",
+    "shortlist": false,
+    "url": "https://www.audacityteam.org/"
+  },
+  {
+    "name": "LMMS",
+    "purpose": "Music production",
+    "category": "AI music, sound effects and audio processing",
+    "shortlist": false,
+    "url": "https://lmms.io/"
+  },
+  {
+    "name": "Kdenlive",
+    "purpose": "Multi-track editing, effects and keyframes",
+    "category": "Professional video editing and processing",
+    "shortlist": false,
+    "url": "https://kdenlive.org/"
+  },
+  {
+    "name": "DaVinci Resolve",
+    "purpose": "Editing and color grading; free proprietary edition",
+    "category": "Professional video editing and processing",
+    "shortlist": false,
+    "url": "https://www.blackmagicdesign.com/products/davinciresolve"
+  },
+  {
+    "name": "Shotcut",
+    "purpose": "Cross-platform video editing",
+    "category": "Professional video editing and processing",
+    "shortlist": false,
+    "url": "https://shotcut.org/"
+  },
+  {
+    "name": "OpenShot",
+    "purpose": "Video editing and transitions",
+    "category": "Professional video editing and processing",
+    "shortlist": false,
+    "url": "https://www.openshot.org/"
+  },
+  {
+    "name": "FFmpeg",
+    "purpose": "Video and audio processing",
+    "category": "Professional video editing and processing",
+    "shortlist": true,
+    "url": "https://ffmpeg.org/"
+  },
+  {
+    "name": "MLT Framework",
+    "purpose": "Multimedia editing engine",
+    "category": "Professional video editing and processing",
+    "shortlist": false,
+    "url": "https://www.mltframework.org/"
+  },
+  {
+    "name": "MoviePy",
+    "purpose": "Python-based video editing",
+    "category": "Professional video editing and processing",
+    "shortlist": false,
+    "url": "https://github.com/Zulko/moviepy"
+  },
+  {
+    "name": "PyAV",
+    "purpose": "Python bindings for FFmpeg",
+    "category": "Professional video editing and processing",
+    "shortlist": false,
+    "url": "https://github.com/PyAV-Org/PyAV"
+  },
+  {
+    "name": "GStreamer",
+    "purpose": "Multimedia processing",
+    "category": "Professional video editing and processing",
+    "shortlist": false,
+    "url": "https://gstreamer.freedesktop.org/"
+  },
+  {
+    "name": "OpenTimelineIO",
+    "purpose": "Timeline interchange",
+    "category": "Professional video editing and processing",
+    "shortlist": false,
+    "url": "https://github.com/AcademySoftwareFoundation/OpenTimelineIO"
+  },
+  {
+    "name": "Blender",
+    "purpose": "3D animation, VFX and rendering",
+    "category": "Motion graphics, animation and VFX",
+    "shortlist": true,
+    "url": "https://www.blender.org/"
+  },
+  {
+    "name": "Natron",
+    "purpose": "Node-based compositing and VFX",
+    "category": "Motion graphics, animation and VFX",
+    "shortlist": false,
+    "url": "https://natrongithub.github.io/"
+  },
+  {
+    "name": "Remotion",
+    "purpose": "React-based video generation; eligibility-based free license",
+    "category": "Motion graphics, animation and VFX",
+    "shortlist": true,
+    "url": "https://github.com/remotion-dev/remotion"
+  },
+  {
+    "name": "Motion Canvas",
+    "purpose": "Programmatic 2D animation",
+    "category": "Motion graphics, animation and VFX",
+    "shortlist": false,
+    "url": "https://github.com/motion-canvas/motion-canvas"
+  },
+  {
+    "name": "Manim",
+    "purpose": "Mathematical animations",
+    "category": "Motion graphics, animation and VFX",
+    "shortlist": false,
+    "url": "https://github.com/ManimCommunity/manim"
+  },
+  {
+    "name": "Three.js",
+    "purpose": "3D graphics",
+    "category": "Motion graphics, animation and VFX",
+    "shortlist": false,
+    "url": "https://threejs.org/"
+  },
+  {
+    "name": "PixiJS",
+    "purpose": "Accelerated 2D graphics",
+    "category": "Motion graphics, animation and VFX",
+    "shortlist": false,
+    "url": "https://pixijs.com/"
+  },
+  {
+    "name": "Lottie",
+    "purpose": "Vector animations",
+    "category": "Motion graphics, animation and VFX",
+    "shortlist": false,
+    "url": "https://github.com/airbnb/lottie-web"
+  },
+  {
+    "name": "Synfig Studio",
+    "purpose": "2D animation",
+    "category": "Motion graphics, animation and VFX",
+    "shortlist": false,
+    "url": "https://www.synfig.org/"
+  },
+  {
+    "name": "OpenToonz",
+    "purpose": "Animation production",
+    "category": "Motion graphics, animation and VFX",
+    "shortlist": false,
+    "url": "https://opentoonz.github.io/e/"
+  },
+  {
+    "name": "Inkscape",
+    "purpose": "Vector graphics",
+    "category": "Motion graphics, animation and VFX",
+    "shortlist": false,
+    "url": "https://inkscape.org/"
+  },
+  {
+    "name": "GIMP",
+    "purpose": "Raster image editing",
+    "category": "Image editing",
+    "shortlist": false,
+    "url": "https://www.gimp.org/"
+  },
+  {
+    "name": "Krita",
+    "purpose": "Digital painting and illustration",
+    "category": "Image editing",
+    "shortlist": false,
+    "url": "https://krita.org/"
+  },
+  {
+    "name": "Darktable",
+    "purpose": "Photo development and color",
+    "category": "Image editing",
+    "shortlist": false,
+    "url": "https://www.darktable.org/"
+  },
+  {
+    "name": "RawTherapee",
+    "purpose": "RAW image processing",
+    "category": "Image editing",
+    "shortlist": false,
+    "url": "https://rawtherapee.com/"
+  },
+  {
+    "name": "Pillow",
+    "purpose": "Python image processing",
+    "category": "Image editing",
+    "shortlist": false,
+    "url": "https://github.com/python-pillow/Pillow"
+  },
+  {
+    "name": "ImageMagick",
+    "purpose": "Image conversion and manipulation",
+    "category": "Image editing",
+    "shortlist": false,
+    "url": "https://imagemagick.org/"
+  },
+  {
+    "name": "OpenCV",
+    "purpose": "Computer vision and image processing",
+    "category": "Image editing",
+    "shortlist": true,
+    "url": "https://github.com/opencv/opencv"
+  },
+  {
+    "name": "Real-ESRGAN",
+    "purpose": "Image upscaling",
+    "category": "AI upscaling and restoration",
+    "shortlist": true,
+    "url": "https://github.com/xinntao/Real-ESRGAN"
+  },
+  {
+    "name": "Upscayl",
+    "purpose": "Desktop AI upscaling",
+    "category": "AI upscaling and restoration",
+    "shortlist": false,
+    "url": "https://github.com/upscayl/upscayl"
+  },
+  {
+    "name": "GFPGAN",
+    "purpose": "Face restoration",
+    "category": "AI upscaling and restoration",
+    "shortlist": false,
+    "url": "https://github.com/TencentARC/GFPGAN"
+  },
+  {
+    "name": "CodeFormer",
+    "purpose": "Facial detail restoration",
+    "category": "AI upscaling and restoration",
+    "shortlist": false,
+    "url": "https://github.com/sczhou/CodeFormer"
+  },
+  {
+    "name": "RIFE",
+    "purpose": "Frame interpolation",
+    "category": "AI upscaling and restoration",
+    "shortlist": false,
+    "url": "https://github.com/hzwer/ECCV2022-RIFE"
+  },
+  {
+    "name": "FILM",
+    "purpose": "Smooth frame interpolation",
+    "category": "AI upscaling and restoration",
+    "shortlist": false,
+    "url": "https://github.com/google-research/frame-interpolation"
+  },
+  {
+    "name": "BasicVSR++",
+    "purpose": "Video restoration",
+    "category": "AI upscaling and restoration",
+    "shortlist": false,
+    "url": "https://github.com/ckkelvinchan/BasicVSR_PlusPlus"
+  },
+  {
+    "name": "SUPIR",
+    "purpose": "High-detail image restoration",
+    "category": "AI upscaling and restoration",
+    "shortlist": false,
+    "url": "https://github.com/Fanghua-Yu/SUPIR"
+  },
+  {
+    "name": "Rembg",
+    "purpose": "Background removal",
+    "category": "Background removal, depth and object tracking",
+    "shortlist": false,
+    "url": "https://github.com/danielgatis/rembg"
+  },
+  {
+    "name": "BiRefNet",
+    "purpose": "Detailed subject segmentation",
+    "category": "Background removal, depth and object tracking",
+    "shortlist": false,
+    "url": "https://github.com/ZhengPeng7/BiRefNet"
+  },
+  {
+    "name": "SAM 2",
+    "purpose": "Image and video segmentation",
+    "category": "Background removal, depth and object tracking",
+    "shortlist": true,
+    "url": "https://github.com/facebookresearch/sam2"
+  },
+  {
+    "name": "Depth Anything V2",
+    "purpose": "Depth map generation",
+    "category": "Background removal, depth and object tracking",
+    "shortlist": true,
+    "url": "https://github.com/DepthAnything/Depth-Anything-V2"
+  },
+  {
+    "name": "CoTracker",
+    "purpose": "Video point tracking",
+    "category": "Background removal, depth and object tracking",
+    "shortlist": false,
+    "url": "https://github.com/facebookresearch/co-tracker"
+  },
+  {
+    "name": "Grounding DINO",
+    "purpose": "Text-based object detection",
+    "category": "Background removal, depth and object tracking",
+    "shortlist": false,
+    "url": "https://github.com/IDEA-Research/GroundingDINO"
+  },
+  {
+    "name": "MediaPipe",
+    "purpose": "Face, body and hand tracking",
+    "category": "Background removal, depth and object tracking",
+    "shortlist": false,
+    "url": "https://github.com/google-ai-edge/mediapipe"
+  },
+  {
+    "name": "YOLO (Ultralytics)",
+    "purpose": "Object detection and tracking",
+    "category": "Background removal, depth and object tracking",
+    "shortlist": false,
+    "url": "https://github.com/ultralytics/ultralytics"
+  },
+  {
+    "name": "InsightFace",
+    "purpose": "Facial analysis",
+    "category": "Background removal, depth and object tracking",
+    "shortlist": false,
+    "url": "https://github.com/deepinsight/insightface"
+  },
+  {
+    "name": "Whisper",
+    "purpose": "Speech recognition",
+    "category": "Automatic subtitles and video intelligence",
+    "shortlist": false,
+    "url": "https://github.com/openai/whisper"
+  },
+  {
+    "name": "Whisper.cpp",
+    "purpose": "CPU-optimized transcription",
+    "category": "Automatic subtitles and video intelligence",
+    "shortlist": true,
+    "url": "https://github.com/ggml-org/whisper.cpp"
+  },
+  {
+    "name": "Faster-Whisper",
+    "purpose": "Optimized speech recognition",
+    "category": "Automatic subtitles and video intelligence",
+    "shortlist": false,
+    "url": "https://github.com/SYSTRAN/faster-whisper"
+  },
+  {
+    "name": "WhisperX",
+    "purpose": "Word-level timestamps",
+    "category": "Automatic subtitles and video intelligence",
+    "shortlist": false,
+    "url": "https://github.com/m-bain/whisperX"
+  },
+  {
+    "name": "PySceneDetect",
+    "purpose": "Automatic scene detection",
+    "category": "Automatic subtitles and video intelligence",
+    "shortlist": false,
+    "url": "https://github.com/Breakthrough/PySceneDetect"
+  },
+  {
+    "name": "Pyannote Audio",
+    "purpose": "Speaker diarization",
+    "category": "Automatic subtitles and video intelligence",
+    "shortlist": false,
+    "url": "https://github.com/pyannote/pyannote-audio"
+  },
+  {
+    "name": "Silero VAD",
+    "purpose": "Speech and silence detection",
+    "category": "Automatic subtitles and video intelligence",
+    "shortlist": false,
+    "url": "https://github.com/snakers4/silero-vad"
+  },
+  {
+    "name": "Librosa",
+    "purpose": "Beat and audio analysis",
+    "category": "Automatic subtitles and video intelligence",
+    "shortlist": false,
+    "url": "https://github.com/librosa/librosa"
+  },
+  {
+    "name": "Ollama",
+    "purpose": "Local LLM execution",
+    "category": "Local AI execution and optimization",
+    "shortlist": true,
+    "url": "https://ollama.com/"
+  },
+  {
+    "name": "llama.cpp",
+    "purpose": "Efficient CPU inference",
+    "category": "Local AI execution and optimization",
+    "shortlist": false,
+    "url": "https://github.com/ggml-org/llama.cpp"
+  },
+  {
+    "name": "ComfyUI",
+    "purpose": "Image and video generation workflows",
+    "category": "Local AI execution and optimization",
+    "shortlist": true,
+    "url": "https://github.com/Comfy-Org/ComfyUI"
+  },
+  {
+    "name": "stable-diffusion.cpp",
+    "purpose": "Lightweight diffusion inference",
+    "category": "Local AI execution and optimization",
+    "shortlist": true,
+    "url": "https://github.com/leejet/stable-diffusion.cpp"
+  },
+  {
+    "name": "OpenVINO",
+    "purpose": "Intel hardware optimization",
+    "category": "Local AI execution and optimization",
+    "shortlist": false,
+    "url": "https://github.com/openvinotoolkit/openvino"
+  },
+  {
+    "name": "ONNX Runtime",
+    "purpose": "Optimized model inference",
+    "category": "Local AI execution and optimization",
+    "shortlist": false,
+    "url": "https://github.com/microsoft/onnxruntime"
+  },
+  {
+    "name": "Hugging Face Diffusers",
+    "purpose": "Diffusion model execution",
+    "category": "Local AI execution and optimization",
+    "shortlist": false,
+    "url": "https://github.com/huggingface/diffusers"
+  },
+  {
+    "name": "Hugging Face Transformers",
+    "purpose": "AI model execution",
+    "category": "Local AI execution and optimization",
+    "shortlist": false,
+    "url": "https://github.com/huggingface/transformers"
+  },
+  {
+    "name": "PyTorch",
+    "purpose": "Machine learning framework",
+    "category": "Local AI execution and optimization",
+    "shortlist": false,
+    "url": "https://pytorch.org/"
+  },
+  {
+    "name": "OpenCode",
+    "purpose": "AI coding agent",
+    "category": "Local AI execution and optimization",
+    "shortlist": false,
+    "url": "https://github.com/anomalyco/opencode"
+  },
+  {
+    "name": "Aider",
+    "purpose": "AI coding assistant",
+    "category": "Local AI execution and optimization",
+    "shortlist": false,
+    "url": "https://github.com/Aider-AI/aider"
+  },
+  {
+    "name": "LangGraph",
+    "purpose": "AI agent orchestration",
+    "category": "Local AI execution and optimization",
+    "shortlist": false,
+    "url": "https://github.com/langchain-ai/langgraph"
+  }
+]

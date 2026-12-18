@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=AI Editor Studio
+Comment=Create a video or enhance footage with local Qwen and Remotion
+Exec=/home/sameed/AI-Editor/vlog studio
+Path=/home/sameed/AI-Editor
+Icon=applications-multimedia
+Terminal=false
+Categories=AudioVideo;Video;
